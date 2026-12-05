@@ -1,0 +1,63 @@
+name: "Submit apps (English)"
+description: "Suggest apps for Appleseum Store"
+title: "[Apps]: "
+labels: ["app-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before submitting, please read the [instructions in the README](https://github.com/hyperion-cs/appleseum-store#3.1-submit-app).
+
+  - type: textarea
+    id: apps
+    attributes:
+      label: Apps
+      description: List one app per line (in the same order as the links below) — name, version, and the original app's real name if the app uses a disguised name.
+      placeholder: |
+        Beacon — 2.4.1
+        Notebook — 1.0.3 (original: Horizon)
+    validations:
+      required: true
+
+  - type: textarea
+    id: download-links
+    attributes:
+      label: Download links (.ipa)
+      description: List links one per line in the same order as above, or paste a single link to a shared folder on a file host (e.g., Google Drive, Yandex Disk, Dropbox, MEGA, etc.) accessible without registration or a password. Up to 2 GB per file.
+      placeholder: |
+        https://...
+        https://...
+    validations:
+      required: true
+
+  - type: textarea
+    id: availability
+    attributes:
+      label: App Store availability
+      description: Optional. Mention whether the app is delisted from the App Store and, as far as you know, in which countries (two-letter ISO 3166-1 alpha-2 country codes — e.g., RU, KZ, US, etc., or "worldwide").
+      placeholder: |
+        Delisted in RU, KZ
+        or: Delisted worldwide
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Comment
+      description: Optional. Any extra notes — e.g., notable details about the submitted version or installation.
+      placeholder: "Optional notes..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: "All files were exported from Appleseum in \"Portable\" mode"
+          required: true
+        - label: "All files are original App Store apps (\"Details\" shows \"Signed by Apple App Store\")"
+          required: true
+        - label: "Each file does not exceed 2 GB and all links work without registration or a password"
+          required: true

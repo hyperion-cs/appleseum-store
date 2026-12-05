@@ -1,0 +1,63 @@
+name: "Предложить приложения (Русский)"
+description: "Заявка на добавление приложений в Appleseum Store"
+title: "[Apps]: "
+labels: ["app-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Перед отправкой ознакомьтесь с [инструкцией в README](https://github.com/hyperion-cs/appleseum-store/blob/main/README_RU.md#3.1-submit-app).
+
+  - type: textarea
+    id: apps
+    attributes:
+      label: Предлагаемые приложения
+      description: Укажите по одному приложению на строку (в том же порядке, что и ссылки ниже) — название, версию и реальное название оригинала, если приложение использует маскирующееся название.
+      placeholder: |
+        Маяк — 2.4.1
+        Блокнот — 1.0.3 (оригинал: Горизонт)
+    validations:
+      required: true
+
+  - type: textarea
+    id: download-links
+    attributes:
+      label: Ссылки на скачивание (.ipa)
+      description: Укажите ссылки построчно в том же порядке, что и список выше, либо одну ссылку на общую папку на файлообменнике (напр., Google Drive, Яндекс Диск, Dropbox, MEGA и т.п.) без регистрации и пароля. Размер каждого файла — до 2 ГБ.
+      placeholder: |
+        https://...
+        https://...
+    validations:
+      required: true
+
+  - type: textarea
+    id: availability
+    attributes:
+      label: Доступность в App Store
+      description: Необязательно. Укажите, удалено ли приложение из App Store и, насколько вам известно, в каких странах (двухбуквенные коды стран ISO 3166-1 alpha-2 — напр., RU, KZ, US и т.п. либо "везде").
+      placeholder: |
+        Удалено в RU, KZ
+        или: Удалено везде
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Комментарий
+      description: Необязательно. Любые дополнительные пояснения — напр., особенности предложенной версии или установки.
+      placeholder: "Дополнительные сведения..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Обязательная проверка
+      options:
+        - label: "Все файлы экспортированы из Appleseum в режиме \"Переносимый\""
+          required: true
+        - label: "Все файлы — оригинальные приложения из App Store (в \"Деталях\" указано \"Подписано Apple App Store\")"
+          required: true
+        - label: "Размер каждого файла не превышает 2 ГБ, а ссылки открываются без регистрации и пароля"
+          required: true
