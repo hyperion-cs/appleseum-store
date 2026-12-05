@@ -16,6 +16,8 @@ What this gives you:
 > [!WARNING]
 > Appleseum Store is not an official Apple service. Use it at your own risk; the authors and maintainers accept no responsibility for any problems, and third-party app behavior remains the responsibility of each app's developer.
 
+![Appleseum Store](static/images/store_ru.png)
+
 ## <a name="2-usage" /> [2.](#2-usage) How to use
 Appleseum Store works through [Appleseum](https://github.com/hyperion-cs/appleseum). If you have not set up the utility yet, start with the [Appleseum README](https://github.com/hyperion-cs/appleseum/blob/main/README.md).
 

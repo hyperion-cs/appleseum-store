@@ -16,6 +16,8 @@ Appleseum Store — курируемый каталог приложений д�
 > [!WARNING]
 > Appleseum Store не является официальным сервисом Apple. Вы используете его на свой страх и риск; авторы и сопровождающие не несут ответственности за возможные проблемы, а за поведение сторонних приложений отвечают их разработчики.
 
+![Appleseum Store](static/images/store_ru.png)
+
 ## <a name="2-usage" /> [2.](#2-usage) Как пользоваться
 Appleseum Store работает через [Appleseum](https://github.com/hyperion-cs/appleseum). Если утилита ещё не установлена, начните с [README Appleseum](https://github.com/hyperion-cs/appleseum/blob/main/README_RU.md).
 
