@@ -3,7 +3,12 @@
 
 🏛️ Curated catalog of iOS/iPadOS apps in portable Appleseum format. No jailbreak, periodic re-signing, or reinstallation required — install an app once and keep using it.
 
-[What is Appleseum Store](#1-what-is-appleseum-store) · [How to use](#2-usage) · [FAQ](#3-faq) · [Contributing](#4-contributing)
+## Contents
+
+1. [What is Appleseum Store](#1-what-is-appleseum-store)
+2. [How to use](#2-usage)
+3. [FAQ](#3-faq)
+4. [Contributing](#4-contributing)
 
 ## <a name="1-what-is-appleseum-store" /> [1.](#1-what-is-appleseum-store) What is Appleseum Store
 Appleseum Store is a curated catalog of iOS/iPadOS apps maintained by the developers of [Appleseum](https://github.com/hyperion-cs/appleseum). The catalog focuses mainly on apps that are no longer available in the App Store.
@@ -46,7 +51,8 @@ User submissions help expand the catalog with delisted apps and missing versions
 1. Open the [app submission form](https://github.com/hyperion-cs/appleseum-store/issues/new?template=submit-app-en.yml);
 2. List the apps one per line: name, version (if known), and the original app's real name if the app uses a disguised name (e.g., `Notebook — 1.0.3 (original: Horizon)`) — all other details are read directly from the `.ipa` files;
 3. Paste the download links in the same order, or a single link to a shared folder;
-4. Confirm all three checklist items and optionally note where the app is delisted from the App Store (as far as you know) or add a comment.
+4. Specify whether post-install activation is required (write "No" or provide instructions — deep link, passcode, etc.);
+5. Confirm all three checklist items and optionally note where the app is delisted from the App Store (as far as you know) or add a comment.
 
 You can submit either one app or several in a single issue. Maintainers verify each file before publishing; if some files fail verification or are already in the catalog, the remaining ones will still be added. Once the apps appear in the catalog or the issue is closed, you can delete the temporary files from the file host.
 

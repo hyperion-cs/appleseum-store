@@ -31,6 +31,17 @@ body:
       required: true
 
   - type: textarea
+    id: activation
+    attributes:
+      label: Нужна ли активация?
+      description: Укажите "Нет", если приложения работают сразу после установки. Если для какого-то приложения (напр., с маскирующимся названием) нужна дополнительная активация — напишите инструкцию (диплинк, кодовое слово, особые действия и т.п.).
+      placeholder: |
+        Нет
+        или: Блокнот — после установки открыть диплинк example://activate
+    validations:
+      required: true
+
+  - type: textarea
     id: availability
     attributes:
       label: Доступность в App Store

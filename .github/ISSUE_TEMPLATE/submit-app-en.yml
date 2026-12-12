@@ -31,6 +31,17 @@ body:
       required: true
 
   - type: textarea
+    id: activation
+    attributes:
+      label: Activation required?
+      description: Write "No" if the apps work right after installation. If any app (e.g., a disguised app) requires extra activation, provide the instructions (deep link, passcode, specific steps, etc.).
+      placeholder: |
+        No
+        or: Notebook — after installation, open deep link example://activate
+    validations:
+      required: true
+
+  - type: textarea
     id: availability
     attributes:
       label: App Store availability
