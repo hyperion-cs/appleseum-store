@@ -1,0 +1,66 @@
+name: Update download stats
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash -euo pipefail {0}
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: .github/scripts/stats/go.mod
+          cache-dependency-path: .github/scripts/stats/go.sum
+
+      - name: Test stats collector
+        run: go -C .github/scripts/stats test -race ./...
+
+      - name: Collect and publish stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          STATS_DIR="$RUNNER_TEMP/stats-repo"
+          REPO_URL="https://github.com/${GITHUB_REPOSITORY}.git"
+          AUTH_HEADER="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)"
+
+          rm -rf "$STATS_DIR"
+          git init "$STATS_DIR"
+          git -C "$STATS_DIR" config user.name "github-actions[bot]"
+          git -C "$STATS_DIR" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          REMOTE_HEAD="$(git -c "http.https://github.com/.extraheader=$AUTH_HEADER" ls-remote --heads "$REPO_URL" refs/heads/stats)"
+          if [[ -n "$REMOTE_HEAD" ]]; then
+            git -C "$STATS_DIR" -c "http.https://github.com/.extraheader=$AUTH_HEADER" fetch --depth=1 "$REPO_URL" refs/heads/stats:refs/heads/stats
+            git -C "$STATS_DIR" checkout stats
+          else
+            git -C "$STATS_DIR" checkout --orphan stats
+          fi
+
+          go -C .github/scripts/stats run . -repo "$GITHUB_REPOSITORY" -out "$STATS_DIR/stats.yaml"
+
+          if [[ -z "$(git -C "$STATS_DIR" status --porcelain -- stats.yaml)" ]]; then
+            echo "No changes to stats.yaml; skipping commit."
+            exit 0
+          fi
+
+          git -C "$STATS_DIR" add stats.yaml
+          git -C "$STATS_DIR" commit -m "chore(stats): update download stats ($(date -u +%Y-%m-%d))"
+          git -C "$STATS_DIR" -c "http.https://github.com/.extraheader=$AUTH_HEADER" push "$REPO_URL" HEAD:refs/heads/stats
