@@ -1,155 +1,165 @@
 version: 1
-generatedAt: "2026-12-15T22:57:58Z"
+generatedAt: "2026-12-16T14:16:39Z"
 bundles:
   com.matila.EventPulse:
-    total: 230
+    total: 240
   com.inv.gen:
-    total: 208
+    total: 220
   ru.patrolkit:
-    total: 195
+    total: 203
   uz.yaqin.app:
-    total: 190
+    total: 192
   ru.dvor.app:
-    total: 137
+    total: 147
   io.lithiclabs.strata:
-    total: 128
+    total: 137
   ru.oneme.app:
-    total: 112
+    total: 114
   com.vk.vkvideo.prod:
-    total: 104
-  su.ffg.happ:
-    total: 98
-  ru.mail.mail:
-    total: 95
-  com.imxieyi.andarium:
-    total: 93
+    total: 109
   ru.teens.app:
-    total: 93
+    total: 103
+  su.ffg.happ:
+    total: 103
+  com.imxieyi.andarium:
+    total: 99
+  ru.mail.mail:
+    total: 98
   com.alex.petnear:
-    total: 90
-  com.neuro.app.prod:
-    total: 88
+    total: 94
   com.spiro.lifecompass:
-    total: 84
+    total: 93
+  com.neuro.app.prod:
+    total: 92
   ru.pikabu.pikabu:
-    total: 84
+    total: 87
   ru.rzd.passenger:
-    total: 81
+    total: 84
   eae.potemka.LUKOIL:
-    total: 76
+    total: 80
   ru.avtodor-tr.mobile.new:
+    total: 77
+  com.openai.chat:
     total: 76
   com.vk.vkclient:
-    total: 74
+    total: 75
   ru.avito.app:
-    total: 74
-  com.openai.chat:
-    total: 72
-  ru.mail.cloud:
-    total: 70
+    total: 75
   yoga.appstore:
-    total: 70
-  com.app.home.vault.prod:
-    total: 66
-  com.burakkar.lesenta:
-    total: 66
-  com.event.network:
-    total: 66
-  com.accountingonline.app:
-    total: 65
+    total: 73
+  ru.mail.cloud:
+    total: 72
   com.anthropic.claude:
+    total: 71
+  com.burakkar.lesenta:
+    total: 69
+  com.event.network:
+    total: 69
+  com.app.home.vault.prod:
+    total: 68
+  ru.more.yotaplay:
+    total: 67
+  com.accountingonline.app:
+    total: 66
+  com.google.gemini:
+    total: 66
+  com.dvoe.teaceremony:
     total: 65
   kz.recipes.prom:
-    total: 63
-  ru.more.yotaplay:
-    total: 63
+    total: 65
+  com.ivars.fueltime:
+    total: 64
   online.anero.app:
     total: 62
-  com.dvoe.teaceremony:
-    total: 61
-  com.google.gemini:
-    total: 61
-  com.ivars.fueltime:
-    total: 61
+  com.hvosty.app:
+    total: 60
+  com.samuelfab.kafario:
+    total: 60
+  llc.itdev.incy:
+    total: 60
   com.aarena.app:
     total: 59
-  com.hvosty.app:
+  org.mydiary:
     total: 59
-  com.samuelfab.kafario:
-    total: 58
   ru.rutube.main:
     total: 58
   com.minsvyaz.gosuslugi:
     total: 57
+  com.oxidian.tropa:
+    total: 57
   com.yandex.fintech.bank-app:
     total: 57
-  llc.itdev.incy:
-    total: 57
-  org.mydiary:
+  ru.yoo.money:
     total: 57
   app.speakaboo.com:
     total: 56
-  com.oxidian.tropa:
-    total: 56
-  ru.yoo.money:
-    total: 55
-  apps.homepreserves.prohome:
-    total: 53
   com.slicingdice.game:
+    total: 56
+  com.loveapp.gooses:
+    total: 55
+  com.pcgger.alink.apps:
+    total: 55
+  ai.x.GrokApp:
+    total: 54
+  apple.hiddify.com:
+    total: 54
+  ru.atoy.selfcare:
+    total: 54
+  apps.homepreserves.prohome:
     total: 53
   com.vk.mail:
     total: 53
-  ru.atoy.selfcare:
-    total: 53
   com.a-interior.app:
     total: 52
-  com.loveapp.gooses:
-    total: 52
-  com.pcgger.alink.apps:
-    total: 52
-  ai.x.GrokApp:
-    total: 51
   com.spotify.client:
-    total: 51
+    total: 52
+  ru.bakbonus.appstarter:
+    total: 52
   ru.haraba:
+    total: 52
+  com.vk.community-admin:
     total: 51
-  apple.hiddify.com:
-    total: 50
+  ru.bankuralsib.mb.iphone:
+    total: 51
   com.athleo.release:
     total: 50
-  com.vk.community-admin:
+  com.getoscil.oscil:
     total: 50
   ru.nspk.sbpay:
     total: 50
-  com.getoscil.oscil:
+  ru.rencredit.RenCredit:
     total: 49
+  com.kode.pobeda.aero:
+    total: 48
   com.music.vk:
     total: 48
-  ru.bakbonus.appstarter:
-    total: 48
+  com.blancvpn.app:
+    total: 47
+  com.sd.homuz:
+    total: 47
+  ru.aeroflot.afl:
+    total: 47
   ru.odnoklassniki.iphone:
     total: 47
-  com.blancvpn.app:
+  com.eaptechka.ios:
     total: 46
-  ru.rencredit.RenCredit:
+  com.sm.FlowTime:
+    total: 46
+  org.redshieldvpn.app.ios:
     total: 46
   app.cleanorder.hudorban:
     total: 45
-  com.kode.pobeda.aero:
+  com.bageologyapp:
     total: 45
-  com.sm.FlowTime:
-    total: 45
-  org.redshieldvpn.app.ios:
-    total: 45
-  ru.aeroflot.afl:
-    total: 45
-  ru.bankuralsib.mb.iphone:
-    total: 45
-  com.eaptechka.ios:
-    total: 44
   com.digit.budg:
-    total: 43
+    total: 44
   com.pecta.zoodelivery:
+    total: 44
+  com.teboil.azs:
+    total: 44
+  kz.origon.empapp:
+    total: 44
+  am.solidapp:
     total: 43
   ru.yandex.mobile.zen:
     total: 43
@@ -159,71 +169,71 @@ bundles:
     total: 42
   com.applap.Pharma:
     total: 42
-  com.sd.homuz:
+  com.svoi.bank:
+    total: 42
+  com.wildberries.WBPayClient:
     total: 42
   ru.gosuslugi.goskey:
     total: 42
-  com.bageologyapp:
-    total: 41
-  com.teboil.azs:
-    total: 41
   com.vk.dating:
     total: 41
-  kz.origon.empapp:
+  ge.kk.bestreminders:
     total: 41
-  am.solidapp:
-    total: 40
-  com.svoi.bank:
-    total: 40
-  com.wildberries.WBPayClient:
-    total: 40
+  ru.mobile.timob:
+    total: 41
+  ru.tele-tie.app:
+    total: 41
   ru.vtbmobile.client:
-    total: 39
+    total: 41
+  com.piotukh.katsiaryna.mysticalMerchant:
+    total: 40
+  org.amnezia.AmneziaVPN:
+    total: 40
   com.advancy.app:
-    total: 38
+    total: 39
   com.allgoritm.Youla:
+    total: 39
+  com.novado.mobile.bankhlynov:
+    total: 39
+  kz.rstls.bss:
+    total: 39
+  com.canva.canvaeditor:
     total: 38
   com.hatouchyts.codelock:
     total: 38
   com.minsvyaz.gosuslugi.auto:
     total: 38
-  com.novado.mobile.bankhlynov:
-    total: 38
-  ru.mobile.timob:
-    total: 38
-  ru.tele-tie.app:
-    total: 38
-  com.canva.canvaeditor:
-    total: 37
   com.splitactivities.app:
-    total: 37
-  ge.kk.bestreminders:
-    total: 37
-  org.amnezia.AmneziaVPN:
+    total: 38
+  com.moveupwithai.app:
     total: 37
   ru.gazprom.mrgmobileappv2:
+    total: 37
+  ru.mtsbank.mobbank.beta:
     total: 37
   ru.swan.kvrachu:
     total: 37
   ru.tele2.selfcare:
     total: 37
-  kz.rstls.bss:
+  com.mariabash.smartdomophone:
+    total: 36
+  ru.avangard.ios:
     total: 36
   ru.ideast.GazpromAZS-iOS:
     total: 36
-  ru.mtsbank.mobbank.beta:
+  ru.taya-assistant.app:
+    total: 36
+  ru.pyanzin.siberia:
     total: 35
   ru.start.ios.reader:
     total: 35
-  ru.taya-assistant.app:
-    total: 35
   ru.tcsbank.mobileclient:
     total: 35
-  com.mariabash.smartdomophone:
+  com.itsportliver.health:
     total: 34
   com.netflix.Netflix:
     total: 34
-  ru.avangard.ios:
+  ru.bcs.bank-online:
     total: 34
   ru.central-ppk.Timetable:
     total: 34
@@ -231,11 +241,15 @@ bundles:
     total: 34
   ru.gosuslugi.pos:
     total: 34
+  ru.insttek.kuperapp:
+    total: 34
+  com.adguard.ios.AdGuardVPN:
+    total: 33
   com.clientloop.app:
     total: 33
-  com.dubanevich.chess:
+  com.cloudflare.1dot1dot1dot1:
     total: 33
-  com.moveupwithai.app:
+  com.dubanevich.chess:
     total: 33
   com.silvadiane.ayield:
     total: 33
@@ -243,39 +257,29 @@ bundles:
     total: 33
   ru.abb.akbarsonline:
     total: 33
-  ru.bcs.bank-online:
+  ru.billfo.mobile:
     total: 33
-  ru.insttek.kuperapp:
+  ru.grino.app:
     total: 33
   ru.s7.s7app:
     total: 33
   ru.wink.music:
     total: 33
-  com.adguard.ios.AdGuardVPN:
+  all.included.bolvanka:
     total: 32
   com.handy-technologies.TKEnergy:
-    total: 32
-  com.itsportliver.health:
     total: 32
   notion.id:
     total: 32
   org.reactjs.native.prod.AuReactNativeApp:
     total: 32
-  ru.grino.app:
-    total: 32
-  ru.pyanzin.siberia:
+  ru.cifra.dbo:
     total: 32
   ru.rsb.mobbank:
     total: 32
-  all.included.bolvanka:
-    total: 31
   am.invest.imanager:
     total: 31
-  com.cloudflare.1dot1dot1dot1:
-    total: 31
   com.nspk.mir-loyalty:
-    total: 31
-  ru.cifra.dbo:
     total: 31
   ru.gpmrtv.svod:
     total: 31
@@ -283,17 +287,19 @@ bundles:
     total: 30
   com.aholder.app:
     total: 30
-  ru.billfo.mobile:
+  com.kluchapp.prod:
+    total: 30
+  kg.mkyp.speedmeasurementapp:
+    total: 30
+  ru.mdarmoros.carpulse:
     total: 30
   com.freelancecase:
     total: 29
   com.icemobile.lenta:
     total: 29
-  com.kluchapp.prod:
-    total: 29
-  com.bizbalance.app:
+  com.agro.agriculturalApplication:
     total: 28
-  kg.mkyp.speedmeasurementapp:
+  com.bizbalance.app:
     total: 28
   ru.e2e4online.shop:
     total: 28
@@ -301,17 +307,29 @@ bundles:
     total: 27
   com.investtools.dividends.calendar:
     total: 27
+  com.jkcoxson.LocalDevVPN:
+    total: 27
   com.lenta.lentochka:
+    total: 27
+  ru.faktura.agropromcredit.person:
     total: 27
   ru.npp.app:
     total: 27
   ru.sberlogistics.App:
     total: 27
-  com.agro.agriculturalApplication:
-    total: 26
+  ru.wildberries.wbbusiness:
+    total: 27
   com.alrosa:
     total: 26
+  com.assetsonline.ios:
+    total: 26
   com.getmyflowapp.myflow:
+    total: 26
+  com.konsierge.konsierge:
+    total: 26
+  com.mobilecheck.survey:
+    total: 26
+  com.sdisk.mcd:
     total: 26
   org.news.finance.io:
     total: 26
@@ -319,60 +337,44 @@ bundles:
     total: 26
   ru.domofond.app:
     total: 26
-  ru.faktura.agropromcredit.person:
-    total: 26
-  ru.mdarmoros.carpulse:
-    total: 26
   ru.megamarket.pro:
     total: 26
   ru.rshb.dbo:
     total: 26
-  com.assetsonline.ios:
-    total: 25
   com.isour.meetup:
     total: 25
-  com.jkcoxson.LocalDevVPN:
+  com.mysavespot.app:
     total: 25
-  com.sdisk.mcd:
+  com.novainsight.policytimer:
+    total: 25
+  ru.ainvestorschool:
     total: 25
   ru.bookmate.reader:
     total: 25
   ru.fingram:
     total: 25
-  ru.shustin.kurochkaRyaba:
+  ru.mts.MTSPartnerApp:
     total: 25
-  ru.wildberries.wbbusiness:
+  ru.shustin.kurochkaRyaba:
     total: 25
   BlueBR:
     total: 24
-  com.konsierge.konsierge:
-    total: 24
-  com.mobilecheck.survey:
-    total: 24
-  com.mysavespot.app:
-    total: 24
-  com.novainsight.policytimer:
-    total: 24
   com.pianowave.musicgame:
     total: 24
-  ru.ainvestorschool:
+  io.tailscale.ipn.ios:
     total: 24
-  ru.mts.MTSPartnerApp:
+  ru.coinsplit.m:
+    total: 24
+  ru.vsk.renovation:
     total: 24
   st.learner.main:
     total: 24
-  io.tailscale.ipn.ios:
+  com.ev.siv.res:
     total: 23
   ru.alfacapital.lk:
     total: 23
-  ru.coinsplit.m:
-    total: 23
-  ru.vsk.renovation:
-    total: 23
   ru.yota.selfcare:
     total: 23
-  com.ev.siv.res:
-    total: 22
   ru.radiotoolkit.app.marusya:
     total: 22
   ru.rbc.reader:
@@ -395,12 +397,12 @@ bundles:
     total: 20
   com.hevarkian.taiga:
     total: 19
+  com.business.corpcabinet:
+    total: 18
   ru.dmart.kak-jit:
     total: 18
   ru.mosreg.StrelkaMO:
     total: 17
-  com.business.corpcabinet:
-    total: 16
   com.garagebrief.ai:
     total: 16
   ru.yandex.mobile.radio:
@@ -417,8 +419,6 @@ bundles:
     total: 11
   ru.pro-zdorovye:
     total: 11
-  com.piotukh.katsiaryna.mysticalMerchant:
-    total: 10
   pro.smartitservices.getquote:
     total: 8
   ru.uchi.main:
