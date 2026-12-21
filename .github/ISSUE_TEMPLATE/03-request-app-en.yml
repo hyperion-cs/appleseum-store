@@ -1,0 +1,50 @@
+name: "Request apps (English)"
+description: "Ask the community to find and add apps to our catalog"
+labels: ["app request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before you start, check our catalog and search [existing issues](https://github.com/hyperion-cs/appleseum-store/issues). If you already have the `.ipa` files, use the [Submit apps](https://github.com/hyperion-cs/appleseum-store/issues/new?template=01-submit-app-en.yml) form instead.
+
+  - type: textarea
+    id: apps
+    attributes:
+      label: Requested apps
+      description: List one app per line — name (and the original app's real name if it uses a disguised name), plus a specific version if it matters.
+      placeholder: |
+        Beacon
+        Notebook — 1.0.3 (original: Horizon)
+    validations:
+      required: true
+
+  - type: textarea
+    id: links
+    attributes:
+      label: App Store links or Bundle IDs
+      description: Optional. App Store links (including old/dead ones) or `Bundle ID` values, one per line.
+      placeholder: |
+        https://apps.apple.com/...
+        com.example.app
+    validations:
+      required: false
+
+  - type: textarea
+    id: availability
+    attributes:
+      label: App Store availability
+      description: Optional. Mention where the app is delisted or in which countries it is still available (e.g., RU, KZ, US, etc., or "worldwide").
+      placeholder: |
+        Delisted in RU
+        or: Available in JP, KR
+    validations:
+      required: false
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional details
+      description: Optional. Any extra notes.
+      placeholder: "Optional details..."
+    validations:
+      required: false

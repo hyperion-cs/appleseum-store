@@ -1,0 +1,50 @@
+name: "Поиск приложений (Русский)"
+description: "Попросить найти и добавить приложения в наш каталог"
+labels: ["app request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Прежде чем начать, проверьте наш каталог и [существующие issues](https://github.com/hyperion-cs/appleseum-store/issues). Если файлы `.ipa` у вас уже есть, используйте форму [Предложить приложения](https://github.com/hyperion-cs/appleseum-store/issues/new?template=02-submit-app-ru.yml).
+
+  - type: textarea
+    id: apps
+    attributes:
+      label: Нужные приложения
+      description: Укажите по одному приложению на строку — название (и оригинальное название, если приложение маскируется), а также нужную версию, если это важно.
+      placeholder: |
+        Маяк
+        Блокнот — 1.0.3 (оригинал: Горизонт)
+    validations:
+      required: true
+
+  - type: textarea
+    id: links
+    attributes:
+      label: Ссылки на App Store или Bundle ID
+      description: Необязательно. Ссылки на приложения в App Store (в т.ч. старые/нерабочие) или их `Bundle ID`, по одному на строку.
+      placeholder: |
+        https://apps.apple.com/...
+        com.example.app
+    validations:
+      required: false
+
+  - type: textarea
+    id: availability
+    attributes:
+      label: Доступность в App Store
+      description: Необязательно. Укажите, где приложение удалено или в каких странах оно ещё доступно (напр., RU, KZ, US и т.п. либо "везде").
+      placeholder: |
+        Удалено в RU
+        или: Доступно в JP, KR
+    validations:
+      required: false
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Дополнительные детали
+      description: Необязательно. Любые дополнительные пояснения.
+      placeholder: "Дополнительные сведения..."
+    validations:
+      required: false

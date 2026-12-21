@@ -1,7 +1,6 @@
 name: "Предложить приложения (Русский)"
 description: "Заявка на добавление приложений в Appleseum Store"
-title: "[Apps]: "
-labels: ["app-submission"]
+labels: ["app submission"]
 body:
   - type: markdown
     attributes:

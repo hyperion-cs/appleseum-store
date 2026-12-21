@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Appleseum"
+    url: https://github.com/hyperion-cs/appleseum/issues
+    about: "Report a problem or suggest an improvement for the Appleseum utility / Сообщить о проблеме или предложить улучшение самой утилиты Appleseum"

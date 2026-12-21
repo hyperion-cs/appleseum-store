@@ -1,7 +1,6 @@
 name: "Submit apps (English)"
 description: "Suggest apps for Appleseum Store"
-title: "[Apps]: "
-labels: ["app-submission"]
+labels: ["app submission"]
 body:
   - type: markdown
     attributes:

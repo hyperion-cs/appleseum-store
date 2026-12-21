@@ -48,7 +48,7 @@ User submissions help expand the catalog with delisted apps and missing versions
 4. Upload the saved files (individually or in a shared folder) to a file host accessible by direct link without registration or a password (e.g., Google Drive, Yandex Disk, Dropbox, MEGA, etc.).
 
 **Submitting a request:**
-1. Open the [app submission form](https://github.com/hyperion-cs/appleseum-store/issues/new?template=submit-app-en.yml);
+1. Open the [app submission form](https://github.com/hyperion-cs/appleseum-store/issues/new?template=01-submit-app-en.yml);
 2. List the apps one per line: name, version (if known), and the original app's real name if the app uses a disguised name (e.g., `Notebook — 1.0.3 (original: Horizon)`) — all other details are read directly from the `.ipa` files;
 3. Paste the download links in the same order, or a single link to a shared folder;
 4. Specify whether post-install activation is required (write "No" or provide instructions — deep link, passcode, etc.);
